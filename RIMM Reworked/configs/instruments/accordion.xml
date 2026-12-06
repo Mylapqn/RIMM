@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Override>
-    <Item name="" identifier="accordion" subcategory="[Music mod] RIMM Reworked" category="Misc" Tags="smallitem, accordion" scale="0.5" description="" price="300" impactsoundtag="impact_metal_light" isshootable="true" HideConditionBar="true">
+    <Item name="" identifier="accordion" subcategory="[Music mod] RIMM Reworked" category="Misc" Tags="smallitem, accordion, instrument" scale="0.5" description="" price="300" impactsoundtag="impact_metal_light" isshootable="true" HideConditionBar="true">
 
         <PreferredContainer primary="abandonedcrewcab" spawnprobability="0.03"/>
         <PreferredContainer secondary="wreckstoragecab" spawnprobability="0.03"/>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Override>
-    <Item name="" identifier="harmonica" subcategory="[Music mod] RIMM Reworked" category="Misc" Tags="smallitem, harmonica" scale="0.5" description="" price="300" impactsoundtag="impact_metal_light" isshootable="true" HideConditionBar="true">
+    <Item name="" identifier="harmonica" subcategory="[Music mod] RIMM Reworked" category="Misc" Tags="smallitem, harmonica, instrument" scale="0.5" description="" price="300" impactsoundtag="impact_metal_light" isshootable="true" HideConditionBar="true">
         
         <Upgrade gameversion="0.15.13.0" scale="0.5"/>
         <PreferredContainer primary="crewcab" spawnprobability="0.01"/>

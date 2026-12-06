@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Items>
-    <Item name="Chorus Book" description="A binder containing song lyrics." identifier="garnet-chorusbook" subcategory="[Music mod] RIMM Reworked" category="Misc" Tags="smallitem, chorus-book" scale="0.5" price="300" impactsoundtag="impact_metal_light" isshootable="true">
+    <Item name="Chorus Book" description="A binder containing song lyrics." identifier="garnet-chorusbook" subcategory="[Music mod] RIMM Reworked" category="Misc" Tags="smallitem, chorus-book, instrument" scale="0.5" price="300" impactsoundtag="impact_metal_light" isshootable="true">
 
         <PreferredContainer primary="crewcab" spawnprobability="0.01"/>
         <PreferredContainer primary="abandonedcrewcab" spawnprobability="0.1"/>
