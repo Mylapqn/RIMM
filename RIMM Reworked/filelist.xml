@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<contentpackage name="[Music mod] RIMM Reworked" modversion="1.5.1" corepackage="False" steamworkshopid="2728646394" gameversion="1.11.5.0" altnames="RIMM Reworked">
+<contentpackage name="[Music mod] RIMM Reworked" modversion="1.5.4" corepackage="False" steamworkshopid="2728646394" gameversion="1.15.34.1" altnames="RIMM Reworked" AccentColor="{R:255 G:255 B:255 A:255}">
   <Item file="%ModDir%/configs/instruments/guitar.xml" />
   <Item file="%ModDir%/configs/guitar/Ceta.xml" />
   <Item file="%ModDir%/configs/guitar/CrazyFrog.xml" />

@@ -18,6 +18,9 @@
         <Sprite texture="%ModDir%/graphics/ChorusSprite.png" sourcerect="0,0,100,72" depth="0.5" origin="0.5,0.9"/>
 
         <Body width="50" height="30"/>
+
+        <RangedWeapon reload="1"/>
+
         <Holdable slots="RightHand+LeftHand,Any" aimable="false" aimpos="50,-40" handle1="-20,0" handle2="-10,0" swingamount="50,0" swingspeed="0.5" swingwhenusing="true" msg="ItemMsgPickUpSelect">
             <StatusEffect type="OnUse" targettype="Contained">
                 <Use />
